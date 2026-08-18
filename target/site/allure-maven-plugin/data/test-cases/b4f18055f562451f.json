@@ -1,0 +1,96 @@
+{
+  "uid" : "b4f18055f562451f",
+  "name" : "Параметризованное создание заказа с выбором цвета",
+  "fullName" : "CreateOrderParamTest.createOrderWithDifferentColorOptions[Тест выбора цвета самоката: [GREY]]",
+  "historyId" : "b692dba9ff87d191b92a7cd4478636c0",
+  "time" : {
+    "start" : 1787051394721,
+    "stop" : 1787051394901,
+    "duration" : 180
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Отправка запроса на создание заказа с набором цветов: [GREY]",
+      "time" : {
+        "start" : 1787051394721,
+        "stop" : 1787051394896,
+        "duration" : 175
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "60de3a7b9cd9d533",
+        "name" : "Request",
+        "source" : "60de3a7b9cd9d533.html",
+        "type" : "text/html",
+        "size" : 577
+      }, {
+        "uid" : "f3eb86e1ab8d3ace",
+        "name" : "HTTP/1.1 201 Created",
+        "source" : "f3eb86e1ab8d3ace.html",
+        "type" : "text/html",
+        "size" : 775
+      } ],
+      "parameters" : [ {
+        "name" : "order",
+        "value" : "models.Order@2746bc43"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 1,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 2
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : ""
+  }, {
+    "name" : "testClass",
+    "value" : "CreateOrderParamTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "createOrderWithDifferentColorOptions[Тест выбора цвета самоката: [GREY]]"
+  }, {
+    "name" : "suite",
+    "value" : "CreateOrderParamTest"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-Q36NOEI"
+  }, {
+    "name" : "thread",
+    "value" : "10740@DESKTOP-Q36NOEI.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "b4f18055f562451f.json",
+  "parameterValues" : [ ]
+}

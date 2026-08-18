@@ -1,0 +1,126 @@
+{
+  "uid" : "87a7a3b3544e97d0",
+  "name" : "Ошибка авторизации несуществующего пользователя",
+  "fullName" : "LoginCourierTest.loginWithNonExistentCourierReturnsError",
+  "historyId" : "e4cc35b2eb3ce60607c4181e82169d6d",
+  "time" : {
+    "start" : 1787051410121,
+    "stop" : 1787051410441,
+    "duration" : 320
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ {
+      "name" : "Создание предварительного курьера в системе",
+      "time" : {
+        "start" : 1787051410121,
+        "stop" : 1787051410296,
+        "duration" : 175
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "95fb898a963d5723",
+        "name" : "Request",
+        "source" : "95fb898a963d5723.html",
+        "type" : "text/html",
+        "size" : 753
+      }, {
+        "uid" : "7324aec3ff56fc4d",
+        "name" : "HTTP/1.1 201 Created",
+        "source" : "7324aec3ff56fc4d.html",
+        "type" : "text/html",
+        "size" : 768
+      } ],
+      "parameters" : [ {
+        "name" : "courier",
+        "value" : "models.Courier@7d2d7a85"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    }, {
+      "name" : "Авторизация курьера под логином NonExistentUserXYZ_123",
+      "time" : {
+        "start" : 1787051410296,
+        "stop" : 1787051410441,
+        "duration" : 145
+      },
+      "status" : "passed",
+      "steps" : [ ],
+      "attachments" : [ {
+        "uid" : "5d59694d1bf8af8d",
+        "name" : "Request",
+        "source" : "5d59694d1bf8af8d.html",
+        "type" : "text/html",
+        "size" : 683
+      }, {
+        "uid" : "355c4634d2ef4acc",
+        "name" : "HTTP/1.1 404 Not Found",
+        "source" : "355c4634d2ef4acc.html",
+        "type" : "text/html",
+        "size" : 855
+      } ],
+      "parameters" : [ {
+        "name" : "credentials",
+        "value" : "models.CourierCredentials@457f43a2"
+      } ],
+      "stepsCount" : 0,
+      "hasContent" : true,
+      "shouldDisplayMessage" : false,
+      "attachmentsCount" : 2
+    } ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 2,
+    "hasContent" : true,
+    "shouldDisplayMessage" : false,
+    "attachmentsCount" : 4
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : ""
+  }, {
+    "name" : "testClass",
+    "value" : "LoginCourierTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "loginWithNonExistentCourierReturnsError"
+  }, {
+    "name" : "suite",
+    "value" : "LoginCourierTest"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-Q36NOEI"
+  }, {
+    "name" : "thread",
+    "value" : "10740@DESKTOP-Q36NOEI.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "junit4"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "87a7a3b3544e97d0.json",
+  "parameterValues" : [ ]
+}

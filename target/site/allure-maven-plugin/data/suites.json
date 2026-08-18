@@ -1,0 +1,177 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "CreateCourierTest",
+    "children" : [ {
+      "name" : "Нельзя создать курьера без пароля",
+      "uid" : "e2bd752bf36ca9ad",
+      "parentUid" : "1dc0e94a33f3efc71cf1fe6720ef6e53",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051391263,
+        "stop" : 1787051393331,
+        "duration" : 2068
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Нельзя создать двух одинаковых курьеров",
+      "uid" : "64c739566201bd1",
+      "parentUid" : "1dc0e94a33f3efc71cf1fe6720ef6e53",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051393372,
+        "stop" : 1787051394034,
+        "duration" : 662
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Курьера можно создать",
+      "uid" : "8b515c2394eace93",
+      "parentUid" : "1dc0e94a33f3efc71cf1fe6720ef6e53",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051394034,
+        "stop" : 1787051394550,
+        "duration" : 516
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "1dc0e94a33f3efc71cf1fe6720ef6e53"
+  }, {
+    "name" : "CreateOrderParamTest",
+    "children" : [ {
+      "name" : "Параметризованное создание заказа с выбором цвета",
+      "uid" : "b4af02dd35e0171c",
+      "parentUid" : "ab695bfb5197b070b473aa3d7ee52196",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051394557,
+        "stop" : 1787051394721,
+        "duration" : 164
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Параметризованное создание заказа с выбором цвета",
+      "uid" : "b4f18055f562451f",
+      "parentUid" : "ab695bfb5197b070b473aa3d7ee52196",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051394721,
+        "stop" : 1787051394901,
+        "duration" : 180
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Параметризованное создание заказа с выбором цвета",
+      "uid" : "a3ed4080b5ecb8e4",
+      "parentUid" : "ab695bfb5197b070b473aa3d7ee52196",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051394901,
+        "stop" : 1787051395069,
+        "duration" : 168
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Параметризованное создание заказа с выбором цвета",
+      "uid" : "be30c3dd42371cc7",
+      "parentUid" : "ab695bfb5197b070b473aa3d7ee52196",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051395070,
+        "stop" : 1787051395237,
+        "duration" : 167
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "ab695bfb5197b070b473aa3d7ee52196"
+  }, {
+    "name" : "GetOrderListTest",
+    "children" : [ {
+      "name" : "Получение списка заказов",
+      "uid" : "f740248e1acee3ce",
+      "parentUid" : "c7832248a9290f883313b4b0e378c5fa",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051395237,
+        "stop" : 1787051408960,
+        "duration" : 13723
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "c7832248a9290f883313b4b0e378c5fa"
+  }, {
+    "name" : "LoginCourierTest",
+    "children" : [ {
+      "name" : "Успешная авторизация курьера",
+      "uid" : "c8845e2676741e9f",
+      "parentUid" : "add15fd69964ca7a4cdcaf1c76e70e12",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051408960,
+        "stop" : 1787051409481,
+        "duration" : 521
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Ошибка авторизации без логина",
+      "uid" : "5def59b0f340d0b1",
+      "parentUid" : "add15fd69964ca7a4cdcaf1c76e70e12",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051409497,
+        "stop" : 1787051409835,
+        "duration" : 338
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Ошибка авторизации с неверным паролем",
+      "uid" : "1acbf21f38d86019",
+      "parentUid" : "add15fd69964ca7a4cdcaf1c76e70e12",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051409835,
+        "stop" : 1787051410121,
+        "duration" : 286
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    }, {
+      "name" : "Ошибка авторизации несуществующего пользователя",
+      "uid" : "87a7a3b3544e97d0",
+      "parentUid" : "add15fd69964ca7a4cdcaf1c76e70e12",
+      "status" : "passed",
+      "time" : {
+        "start" : 1787051410121,
+        "stop" : 1787051410441,
+        "duration" : 320
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "add15fd69964ca7a4cdcaf1c76e70e12"
+  } ]
+}
