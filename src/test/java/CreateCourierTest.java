@@ -70,11 +70,9 @@ public class CreateCourierTest {
     public void courierCanBeCreated() {
         Courier courier = new Courier(login, password, "Тест");
 
-        // Используем метод-шаг
         Response response = sendCreateCourierRequest(courier);
         response.then().assertThat().statusCode(201).body("ok", is(true));
 
-        // Используем метод-шаг для логина
         Response loginResponse = sendLoginCourierRequest(new CourierCredentials(login, password));
         if (loginResponse.getStatusCode() == 200) {
             courierId = loginResponse.path("id");
@@ -88,7 +86,6 @@ public class CreateCourierTest {
 
         sendCreateCourierRequest(courier); // Первый раз создался успешно
 
-        // Пытаемся создать второй раз
         Response response = sendCreateCourierRequest(courier);
         response.then().assertThat().statusCode(409)
                 .body("message", equalTo("Этот логин уже используется. Попробуйте другой."));

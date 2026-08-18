@@ -24,7 +24,6 @@ public class LoginCourierTest {
         password = RandomStringUtils.randomAlphanumeric(8);
         courierId = 0;
 
-        // Предварительно создаем курьера для тестов авторизации
         Courier courier = new Courier(login, password, "Логин");
         sendCreateCourierRequest(courier);
     }

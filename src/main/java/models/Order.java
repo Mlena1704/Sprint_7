@@ -32,5 +32,6 @@ public class Order {
 
     public void setColor(List<String> color) {
         this.color = color;
+
     }
 }
