@@ -3,6 +3,7 @@ import io.qameta.allure.junit4.DisplayName;
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
+import models.BaseSpec;
 import models.Courier;
 import models.CourierCredentials;
 import org.apache.commons.lang3.RandomStringUtils;
@@ -13,7 +14,6 @@ import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.*;
 
 public class CreateCourierTest {
-    private final String baseUrl = "https://qa-scooter.praktikum-services.ru/";
     private String login;
     private String password;
     private int courierId;
@@ -27,7 +27,9 @@ public class CreateCourierTest {
 
     @After
     public void tearDown() {
-        if (courierId != 0) {
+        Response loginResponse = sendLoginCourierRequest(new CourierCredentials(login, password));
+        if (loginResponse.getStatusCode() == 200) {
+            int courierId = loginResponse.path("id");
             deleteCourier(courierId);
         }
     }
@@ -37,8 +39,7 @@ public class CreateCourierTest {
     public Response sendCreateCourierRequest(Courier courier) {
         return given()
                 .filter(new AllureRestAssured())
-                .baseUri(baseUrl)
-                .contentType(ContentType.JSON)
+                .spec(BaseSpec.getRequestSpec())
                 .body(courier)
                 .when()
                 .post("/api/v1/courier");
@@ -48,8 +49,7 @@ public class CreateCourierTest {
     public Response sendLoginCourierRequest(CourierCredentials credentials) {
         return given()
                 .filter(new AllureRestAssured())
-                .baseUri(baseUrl)
-                .contentType(ContentType.JSON)
+                .spec(BaseSpec.getRequestSpec())
                 .body(credentials)
                 .when()
                 .post("/api/v1/courier/login");
@@ -59,7 +59,7 @@ public class CreateCourierTest {
     public void deleteCourier(int id) {
         given()
                 .filter(new AllureRestAssured())
-                .baseUri(baseUrl)
+                .spec(BaseSpec.getRequestSpec())
                 .when()
                 .delete("/api/v1/courier/" + id);
     }
@@ -100,6 +100,16 @@ public class CreateCourierTest {
     @DisplayName("Нельзя создать курьера без пароля")
     public void cannotCreateCourierWithoutPassword() {
         Courier courier = new Courier(login, "", "Тест");
+
+        Response response = sendCreateCourierRequest(courier);
+        response.then().assertThat().statusCode(400)
+                .body("message", equalTo("Недостаточно данных для создания учетной записи"));
+    }
+
+    @Test
+    @DisplayName("Нельзя создать курьера без логина")
+    public void cannotCreateCourierWithoutLogin() {
+        Courier courier = new Courier("", password,  "Тест");
 
         Response response = sendCreateCourierRequest(courier);
         response.then().assertThat().statusCode(400)
