@@ -3,6 +3,7 @@ import io.qameta.allure.junit4.DisplayName;
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
+import models.BaseSpec;
 import models.Order;
 import org.junit.Test;
 import org.junit.runner.RunWith;
@@ -15,7 +16,6 @@ import static org.hamcrest.Matchers.notNullValue;
 
 @RunWith(Parameterized.class)
 public class CreateOrderParamTest {
-    private final String baseUrl = "https://qa-scooter.praktikum-services.ru/";
     private final List<String> colors;
 
     public CreateOrderParamTest(List<String> colors) {
@@ -30,6 +30,7 @@ public class CreateOrderParamTest {
                 {Arrays.asList("BLACK", "GREY")},
                 {Collections.emptyList()}
         };
+
     }
 
 
@@ -37,8 +38,7 @@ public class CreateOrderParamTest {
     public Response sendCreateOrderRequest(Order order) {
         return given()
                 .filter(new AllureRestAssured())
-                .baseUri(baseUrl)
-                .contentType(ContentType.JSON)
+                .spec(BaseSpec.getRequestSpec())
                 .body(order)
                 .when()
                 .post("/api/v1/orders");
